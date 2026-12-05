@@ -152,7 +152,7 @@ page.goto("https://example.com")
 
 ---
 
-## Latest: v0.7.3 — 108 source-level stealth patches (Chromium 158.0.8127.36.1)
+## Latest: v0.7.4 — 108 source-level stealth patches (Chromium 158.0.8127.36.1)
 
 - **CloakBrowser Pro Stable** — Chromium `158.0.8127.36.1` on every platform: Linux x64 and Linux ARM64, Windows x64, and macOS (Apple Silicon and Intel). Set a `license_key` (`licenseKey` in JS) or the `CLOAKBROWSER_LICENSE_KEY` env var and the wrapper fetches the latest Stable build for your platform automatically. See [CloakBrowser Pro](#cloakbrowser-pro)
 - **.NET 8 / C# client** — CloakBrowser now ships as a NuGet package (`CloakBrowser`), mirroring the Python and JS wrappers.
@@ -439,7 +439,7 @@ ctx = launch_persistent_context(
 )
 ```
 
-Supports all the same options as `launch_context()`: `proxy`, `user_agent`, `viewport`, `locale`, `timezone`, `color_scheme`, `geoip`, `extension_paths`.
+Supports all the same options as `launch_context()`: `proxy`, `user_agent`, `locale`, `timezone`, `color_scheme`, `geoip`, `extension_paths`.
 
 Async version: `launch_persistent_context_async()`.
 
@@ -1467,6 +1467,7 @@ Issues and PRs welcome. If something isn't working, [open an issue](https://gith
 - [@alkaz-nodemaven](https://github.com/alkaz-nodemaven) — GeoIP private proxy address fix
 - [@mvanhorn](https://github.com/mvanhorn) — Python `build_launch_options()` for your own Playwright instance, cloakserve headed mode fix
 - [@adityaanikam](https://github.com/adityaanikam) — cloakserve GeoIP without a proxy
+- [@mertkayacs](https://github.com/mertkayacs) — `clear-cache` keeps the saved license key, raw `%` in proxy credentials for GeoIP
 
 ## Star History
 
